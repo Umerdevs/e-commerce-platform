@@ -1,0 +1,1 @@
+this is a simple e commerce platform which is made for both admin and customer.it is like amazone where you can sell and buy products
